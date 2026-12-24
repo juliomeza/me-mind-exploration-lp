@@ -1,0 +1,1 @@
+async function n(e){try{e.error&&e.load(),await e.play()}catch(t){if(t instanceof DOMException&&t.name==="AbortError")return;const r=document.querySelector("#audio-error");if(!r)return;r.textContent="No se pudo iniciar el sonido. Vuelve a intentarlo.",setTimeout(()=>{r.textContent=""},4500)}}export{n as r};
